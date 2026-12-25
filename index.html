@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neon Dodge</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="hud" aria-live="polite">
+      <div>
+        <span class="label">PONTOS</span>
+        <strong id="score">0000</strong>
+      </div>
+      <div class="title">NEON DODGE</div>
+      <div class="record">
+        <span class="label">RECORDE</span>
+        <strong id="record">0000</strong>
+      </div>
+    </header>
+
+    <section class="arena-wrap">
+      <canvas id="game" width="900" height="600" aria-label="Campo do jogo Neon Dodge"></canvas>
+
+      <div id="startScreen" class="overlay">
+        <div class="overlay-card">
+          <p class="eyebrow">ARCADE // INFINITO</p>
+          <h1>NEON<br>DODGE</h1>
+          <p class="instructions">Desvie dos blocos vermelhos.<br>Use as setas, A/D ou toque nas laterais.</p>
+          <button id="startButton" type="button">JOGAR</button>
+        </div>
+      </div>
+
+      <div id="gameOver" class="overlay hidden">
+        <div class="overlay-card">
+          <p class="eyebrow">SINAL PERDIDO</p>
+          <h2>FIM DE JOGO</h2>
+          <p class="final-score">Pontos: <strong id="finalScore">0</strong></p>
+          <button id="restartButton" type="button">DE NOVO</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span><kbd>←</kbd> <kbd>→</kbd> MOVER</span>
+      <span>EVITE AS BORDAS</span>
+      <span><kbd>R</kbd> REINICIAR</span>
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
